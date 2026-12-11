@@ -3,6 +3,13 @@
  #SISTEMA DE GESTIÓN FOTOGRAFICA 
  #=======================
 
+
+
+import pandas as pd
+import matplotlib.pyplot as plt
+import requests 
+
+
 print("=======================")
 print("IMPACTO FOTOGRÁFICO")
 print("SISTEMA DE GESTIÓN FOTOGRAFICA ")
