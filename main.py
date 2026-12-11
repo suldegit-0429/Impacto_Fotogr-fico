@@ -41,15 +41,23 @@ def registrar_cliente():
      continuar = input("¿ desea registrar otro cliente? (si/no): ")
 
 
-def consultar_clientes():
- 
+def consultar_clientes(): 
     print("\nLISTA DE CLIENTES REGISTRADOS") 
 
-    for cliente in clientes:
-        print("========================")
-        print("Nombre:", cliente["Nombre"])
-        print("Teléfono: ", cliente["Telefono"])
-        print("========================")
+    try:         
+        with open("clientes.txt", "r", encoding="utf-8") as archivo:
+             contenido=archivo.read()
+
+        
+        if contenido:
+            print(contenido)
+        else:
+            print("No hay clientes registrados.")
+
+
+    except FileNotFoundError:
+         print("Todavía no existe un archivo de clientes.")
+
 
 def menu_principal():
    while True:
