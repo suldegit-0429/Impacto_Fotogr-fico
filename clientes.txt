@@ -21,3 +21,9 @@ Teléfono: 30569635896
 Nombre: Jhon Veltran 
 Teléfono: 75236984543
 ========================
+Nombre: Estella Celis Delgado
+Teléfono: 3056938578
+========================
+Nombre: Hernan Dario Arango
+Teléfono: 3215689874
+========================

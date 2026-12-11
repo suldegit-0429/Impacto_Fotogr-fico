@@ -45,11 +45,9 @@ def consultar_clientes():
  
     print("\nLISTA DE CLIENTES REGISTRADOS") 
 
-    for cliente in clientes:
-        print("========================")
-        print("Nombre:", cliente["Nombre"])
-        print("Teléfono: ", cliente["Telefono"])
-        print("========================")
+    with open("clientes.txt", "r", encoding="utf-8") as archivo:
+        for linea in archivo:
+            print(linea.strip())
 
 def menu_principal():
    while True:
